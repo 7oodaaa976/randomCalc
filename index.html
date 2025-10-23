@@ -3,46 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="imgs/icons8-calculator-color-16.png" type="image/x-icon">
-    <link rel="shortcut icon" href="imgs/icons8-calculator-color-32.png" type="image/x-icon">
-    <link rel="stylesheet" href="/css/style.css">
+    <link
+      rel="shortcut icon"
+      href="imgs/icons8-calculator-color-16.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="shortcut icon"
+      href="imgs/icons8-calculator-color-32.png"
+      type="image/x-icon"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/css/style.css" />
     <title>RadnomCalc</title>
-    
   </head>
   <body>
-     <div class="container">
-      <div class="item">
-        <div>
+    <div class="container">
+      <div data-aos="zoom-in" data-aos-duration="2000" class="item">
+        <div  data-aos="zoom-in" data-aos-duration="3000">
           <h3>Generate First number</h3>
           <button class="btn" id="fBtn">Random One</button>
           <p id="resultOne">—</p>
         </div>
 
-        <div>
+        <div  data-aos="zoom-out" data-aos-duration="4000">
           <h3>Generate Second number</h3>
           <button class="btn" id="sBtn">Random Two</button>
           <p id="resultTwo">—</p>
         </div>
 
-        <div class="res">
+        <div  data-aos="fade-in" data-aos-duration="6000" data-aos-delay="2000" class="res">
           <div class="btns">
             <button id="plus">+</button>
             <button id="sub">-</button>
             <button id="multi">*</button>
             <button id="divide">/</button>
           </div>
-          <p id="finalr"></p>
-<button id="reset">
-    <span class="circle1"></span>
-    <span class="circle2"></span>
-    <span class="circle3"></span>
-    <span class="circle4"></span>
-    <span class="circle5"></span>
-    <span class="text">Reset</span>
-</button>
+          <div data-aos="zoom-out" data-aos-duration="1000">
+                      <p id="finalr"></p>
+
+          </div>
+          <button id="reset">
+            <span class="circle1"></span>
+            <span class="circle2"></span>
+            <span class="circle3"></span>
+            <span class="circle4"></span>
+            <span class="circle5"></span>
+            <span class="text">Reset</span>
+          </button>
         </div>
       </div>
     </div>
     <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
   </body>
 </html>

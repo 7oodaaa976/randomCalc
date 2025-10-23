@@ -56,4 +56,5 @@ document.getElementById('divide').addEventListener('click', () => calculate('/')
 reset.addEventListener('click',function(){
     resultOne.textContent=null
     resultTwo.textContent=null
+    finalr.textContent=null
 })
