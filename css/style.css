@@ -1,0 +1,192 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  line-height: 1.6;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: lightcoral;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+  color: white;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.item {
+  background-color: lightseagreen;
+  padding: 3.2rem 6.4rem;
+  min-width: 35rem;
+  box-shadow: 2px 4px 8px 1px white;
+  border-radius: 20px;
+}
+
+/* استثناء .res من خاصية العمود */
+.item div:not(.res) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  border-bottom: 1px solid white;
+  padding-bottom: 1rem;
+}
+
+h3 {
+  margin-bottom: 0.6rem;
+  font-style: italic;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  color: darkblue;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+#fBtn {
+  background: linear-gradient(lightsalmon, #ee05);
+}
+
+#sBtn {
+  background: linear-gradient(#011ffc, #ee05);
+  color: white;
+}
+
+.res {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.btns {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+
+.btns button:not(#reset) {
+  width: 60px;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.btns button:nth-child(1) {
+  background: #00b894;
+}
+.btns button:nth-child(2) {
+  background: #fdcb6e;
+  color: black;
+}
+.btns button:nth-child(3) {
+  background: #0984e3;
+}
+.btns button:nth-child(4) {
+  background: #d63031;
+}
+.btns button:nth-child(5){
+    background-color: darkblue;
+}
+
+.btns button:hover {
+  transform: scale(1.1);
+  opacity: 0.9;
+}
+.finalr{
+    display: block;
+}
+
+@media screen and (max-width: 568px) {
+  .item {
+    padding: 2rem;
+    min-width: fit-content;
+  }
+  .btns {
+    flex-wrap: wrap;
+  }
+  .btns button {
+    width: 45px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+}
+#reset {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  color: white;
+  background-color: #171717;
+  padding: 1em 2em;
+  border: none;
+  border-radius: .6rem;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+#reset span:not(:nth-child(6)) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 30px;
+  width: 30px;
+  background-color: #0c66ed;
+  border-radius: 50%;
+  transition: .6s ease;
+}
+
+#reset span:nth-child(6) {
+  position: relative;
+}
+
+#reset span:nth-child(1) {
+  transform: translate(-3.3em, -4em);
+}
+
+#reset span:nth-child(2) {
+  transform: translate(-6em, 1.3em);
+}
+
+#reset span:nth-child(3) {
+  transform: translate(-.2em, 1.8em);
+}
+
+#reset span:nth-child(4) {
+  transform: translate(3.5em, 1.4em);
+}
+
+#reset span:nth-child(5) {
+  transform: translate(3.5em, -3.8em);
+}
+
+#reset:hover span:not(:nth-child(6)) {
+  transform: translate(-50%, -50%) scale(4);
+  transition: 1.5s ease;
+}
+  
